@@ -1,0 +1,30 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment variables
+.env
+.env.*
+
+# Local model caches and weights
+models/*
+!models/.gitkeep
+
+# Original and processed datasets
+data/raw/*
+data/processed/*
+
+# Temporary files
+.DS_Store
+*.log
+
+# Test and coverage
+.pytest_cache/
+.coverage
+htmlcov/

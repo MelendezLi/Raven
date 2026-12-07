@@ -1,0 +1,28 @@
+
+============================================================
+QUERY: How to repair a bicycle tire
+
+ACADEMIC RESULTS
+- A Practical Framework for Research on Small Business Resilience | Similarity: 0.7293
+- A Practical Framework for Research on Small Business Resilience | Similarity: 0.7241
+- A Practical Framework for Research on Small Business Resilience | Similarity: 0.7205
+
+BOOK RESULTS
+- The Shape of A Missing Archive | Similarity: 0.7409
+- A Map of A Missing Archive | Similarity: 0.7391
+- Where Memory And Loss Begins | Similarity: 0.7235
+
+============================================================
+QUERY: The history of ancient Egyptian architecture
+
+ACADEMIC RESULTS
+- Exploring Water Conservation in Contemporary Communities | Similarity: 0.7569
+- Patterns and Experiences Related to Student Motivation | Similarity: 0.7538
+- Patterns and Experiences Related to Educational Technology | Similarity: 0.7538
+
+BOOK RESULTS
+- The Shape of Forgotten Kingdoms | Similarity: 0.7716
+- The Shape of The Meaning Of Home | Similarity: 0.7623
+- Where Old Magic Begins | Similarity: 0.7620
+
+UNRELATED QUERY TEST COMPLETE

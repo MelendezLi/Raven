@@ -1,0 +1,21 @@
+                                                                             QUERY PLAN                                                                             
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Limit  (cost=20.07..20.08 rows=5 width=81) (actual time=1.060..1.062 rows=5.00 loops=1)
+   Buffers: shared hit=442
+   InitPlan 1
+     ->  Index Scan using academic_papers_pkey on academic_papers academic_papers_1  (cost=0.14..8.16 rows=1 width=18) (actual time=0.020..0.022 rows=1.00 loops=1)
+           Index Cond: (paper_id = 'SYN-ARXIV-0001'::text)
+           Index Searches: 1
+           Buffers: shared hit=2
+   ->  Sort  (cost=11.91..12.16 rows=100 width=81) (actual time=1.057..1.058 rows=5.00 loops=1)
+         Sort Key: ((academic_papers.embedding <=> (InitPlan 1).col1))
+         Sort Method: top-N heapsort  Memory: 26kB
+         Buffers: shared hit=442
+         ->  Seq Scan on academic_papers  (cost=0.00..10.25 rows=100 width=81) (actual time=0.335..1.001 rows=100.00 loops=1)
+               Buffers: shared hit=439
+ Planning:
+   Buffers: shared hit=115
+ Planning Time: 3.477 ms
+ Execution Time: 1.454 ms
+(17 rows)
+

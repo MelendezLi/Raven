@@ -1,0 +1,19 @@
+
+# Machine learning and embeddings
+sentence-transformers
+
+# Database connectivity and vector support
+psycopg[binary]
+pgvector
+
+# Data processing
+pandas
+numpy
+datasets
+
+# Application interface and configuration
+streamlit
+python-dotenv
+
+# Testing
+pytest

@@ -1,0 +1,20 @@
+SET
+                                                                             QUERY PLAN                                                                             
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Limit  (cost=112.91..114.77 rows=5 width=81) (actual time=0.464..0.503 rows=5.00 loops=1)
+   Buffers: shared hit=208
+   InitPlan 1
+     ->  Index Scan using academic_papers_pkey on academic_papers academic_papers_1  (cost=0.14..8.16 rows=1 width=18) (actual time=0.019..0.019 rows=1.00 loops=1)
+           Index Cond: (paper_id = 'SYN-ARXIV-0001'::text)
+           Index Searches: 1
+           Buffers: shared hit=2
+   ->  Index Scan using academic_papers_embedding_idx on academic_papers  (cost=104.75..142.00 rows=100 width=81) (actual time=0.463..0.500 rows=5.00 loops=1)
+         Order By: (embedding <=> (InitPlan 1).col1)
+         Index Searches: 1
+         Buffers: shared hit=208
+ Planning:
+   Buffers: shared hit=115
+ Planning Time: 2.234 ms
+ Execution Time: 0.564 ms
+(15 rows)
+

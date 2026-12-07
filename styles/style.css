@@ -1,0 +1,201 @@
+
+/* ==========================================
+   RAVEN DESIGN SYSTEM
+   Change these variables to customize Raven.
+   ========================================== */
+
+   @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+:root {
+    --background: #111522;
+    --surface: #1B2132;
+    --surface-light: #242C40;
+    --border: #343D53;
+
+    --primary: #A99AE8;
+    --primary-hover: #BDB1F3;
+
+    --heading: #F4F1FA;
+    --text: #D4D5E0;
+    --muted: #9DA4B8;
+
+    --success: #91C9AE;
+
+    --font: "Inter", sans-serif;
+}
+
+/* ==========================================
+   PAGE AND GLOBAL TEXT
+   ========================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+.stApp {
+    background: var(--background);
+    color: var(--text);
+    font-family: var(--font);
+}
+
+[data-testid="stHeader"] {
+    background: transparent;
+}
+
+[data-testid="stAppViewContainer"] {
+    background: var(--background);
+}
+
+h1, h2, h3 {
+    color: var(--heading) !important;
+    letter-spacing: -0.035em;
+}
+
+p, label, li {
+    color: var(--text);
+}
+
+/* ==========================================
+   MAIN CONTENT AREA
+   ========================================== */
+
+.block-container {
+    max-width: 1100px;
+    padding-top: 3rem;
+    padding-bottom: 4rem;
+}
+
+/* ==========================================
+   RAVEN BRANDING
+   ========================================== */
+
+.raven-eyebrow {
+    color: var(--primary);
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    margin-bottom: 0.5rem;
+}
+
+.raven-title {
+    color: var(--heading);
+    font-size: 3.5rem;
+    font-weight: 800;
+    letter-spacing: -0.07em;
+    line-height: 1.1;
+    margin: 0;
+}
+
+.raven-subtitle {
+    color: var(--muted);
+    font-size: 1.05rem;
+    margin-top: 0.8rem;
+    margin-bottom: 1.5rem;
+    max-width: 650px;
+    line-height: 1.7;
+}
+
+.section-label {
+    color: var(--primary);
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.13em;
+    text-transform: uppercase;
+}
+
+/* ==========================================
+   SEARCH INPUTS
+   ========================================== */
+
+[data-testid="stTextInput"] input {
+    background: var(--surface) !important;
+    color: var(--heading) !important;
+    border: 1px solid var(--border) !important;
+    border-radius: 12px !important;
+    min-height: 3rem;
+}
+
+[data-testid="stTextInput"] input:focus {
+    border-color: var(--primary) !important;
+    box-shadow: 0 0 0 1px var(--primary) !important;
+}
+
+[data-testid="stSelectbox"] div[data-baseweb="select"] > div {
+    background: var(--surface);
+    border-color: var(--border);
+    border-radius: 10px;
+    color: var(--heading);
+}
+
+/* ==========================================
+   BUTTONS
+   ========================================== */
+
+.stButton > button,
+.stFormSubmitButton > button {
+    background: var(--primary);
+    color: #171827;
+    border: none;
+    border-radius: 10px;
+    font-weight: 700;
+    min-height: 2.8rem;
+    transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.stButton > button:hover,
+.stFormSubmitButton > button:hover {
+    background: var(--primary-hover);
+    color: #171827;
+    transform: translateY(-1px);
+}
+
+
+/* ==========================================
+   RESULT CARDS
+   ========================================== */
+
+[data-testid="stVerticalBlockBorderWrapper"] {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 0.5rem;
+    margin-bottom: 1rem;
+}
+
+[data-testid="stVerticalBlockBorderWrapper"] h3 {
+    color: var(--heading) !important;
+    font-size: 1.2rem;
+}
+
+[data-testid="stVerticalBlockBorderWrapper"] p {
+    color: var(--text);
+    line-height: 1.7;
+}
+
+
+/* ==========================================
+   DIVIDERS AND SIDEBAR
+   ========================================== */
+
+hr {
+    border-color: var(--border) !important;
+}
+
+[data-testid="stSidebar"] {
+    background: var(--surface);
+}
+
+[data-testid="stSidebar"] p {
+    color: var(--text);
+}
+
+/* ==========================================
+   FOOTER
+   ========================================== */
+
+.raven-footer {
+    color: var(--muted);
+    font-size: 0.75rem;
+    text-align: center;
+    padding-top: 2rem;
+    margin-top: 3rem;
+    border-top: 1px solid var(--border);
+}
